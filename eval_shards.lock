@@ -1,0 +1,8 @@
+{
+  "shards": {
+    "eval_shards/aloha_pen_uncap_heldout.bin": "3ee523845d1036bae6e976e4b5501da38f1fc2097bff746eb0bf8c43968222d4",
+    "eval_shards/aloha_static_thread_velcro_heldout.bin": "8980a8eacc5b51ce87ad36f5c5fee169c823ad1f55a6d2300af29cccdb040b54"
+  },
+  "scheme": "head+tail+size sha256 (1 MiB prefix and suffix)",
+  "prefix_bytes": 1048576
+}

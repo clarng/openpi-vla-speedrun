@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+bench_results/candidate.json
+bench_results/candidate.log
+bench_results/best.json
+bench_results/history.jsonl

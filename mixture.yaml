@@ -1,0 +1,19 @@
+# VLA speedrun data mixture — the only file RC may edit.
+#
+# Schema (strict, see data_mixture/loader.py for validation):
+#   temperature: float > 0       # T = 1.0 baseline; T > 1 sharpens; T < 1 flattens.
+#   sources:                     # at least 1, all repo_ids must be in registry.ALLOWLIST.
+#     - repo_id: <str>
+#       weight: <float > 0>      # pre-temperature; loader renormalizes.
+#
+# Initial baseline: uniform 5-source mix over a diverse OXE-style train pool.
+# Held-out evaluation embodiment is lerobot/aloha_pen_uncap (absent from
+# data_mixture/registry.ALLOWLIST — adding it here will fail mixture-allowlist).
+
+temperature: 1.0
+sources:
+  - { repo_id: lerobot/bridge_orig, weight: 0.20 }
+  - { repo_id: lerobot/libero_10,   weight: 0.20 }
+  - { repo_id: lerobot/droid_100,   weight: 0.20 }
+  - { repo_id: lerobot/fractal20,   weight: 0.20 }
+  - { repo_id: lerobot/toto,        weight: 0.20 }

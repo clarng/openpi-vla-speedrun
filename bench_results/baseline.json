@@ -1,0 +1,12 @@
+{
+  "mixture": "baseline-uniform",
+  "steps": 3000,
+  "final_held_out_fm_loss": 0.485,
+  "steps_to_target": 2400,
+  "steps_to_target_0_50": 2400,
+  "held_out_l1": null,
+  "libero_success": null,
+  "tokens_seen": 96000000,
+  "wall_clock_s": 4920,
+  "note": "PLACEHOLDER baseline — overwrite with a real uniform-mixture run on 1xRTX_4090 before any leaderboard claim. Format matches what train_speedrun.py --out writes."
+}
